@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Math-drums/static/css/main.e6c13ad2.css",
+    "main.js": "/Math-drums/static/js/main.35c83fb6.js",
+    "static/js/453.ebb5a0ef.chunk.js": "/Math-drums/static/js/453.ebb5a0ef.chunk.js",
+    "index.html": "/Math-drums/index.html",
+    "main.e6c13ad2.css.map": "/Math-drums/static/css/main.e6c13ad2.css.map",
+    "main.35c83fb6.js.map": "/Math-drums/static/js/main.35c83fb6.js.map",
+    "453.ebb5a0ef.chunk.js.map": "/Math-drums/static/js/453.ebb5a0ef.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e6c13ad2.css",
+    "static/js/main.35c83fb6.js"
+  ]
+}
